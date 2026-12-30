@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="luccas03x.github.io/Forest-Tours/"><strong>Acessar o site »</strong></a>
+  <a href="https://luccas03x.github.io/Forest-Tours/"><strong>Acessar o site »</strong></a>
 </p>
 
 <p align="center">
