@@ -1,4 +1,4 @@
-<h1 align="center">🌳 Florestas</h1>
+<h1 align="center">🌳 Tour de Florestas</h1>
 
 <p align="center">
   O site de uma agência fictícia de turismo, com um slider que leva você por florestas de cinco lugares do mundo.
