@@ -266,3 +266,142 @@
 .navigation span:nth-child(1):hover i {
     color: #444;
 }
+
+/* RESPONSIVO */
+
+/* Notebooks */
+@media (max-width: 1500px) {
+    .penetrate-blur h1,
+    .right-info h1 {
+        font-size: 190px;
+    }
+
+    /* Sobe a palavra para não encostar no texto */
+    .left-info .penetrate-blur,
+    .slide .right-info {
+        padding-bottom: 100px;
+    }
+
+    .right-info h3 {
+        font-size: 60px;
+        transform: translateY(125px);
+    }
+
+    .content p {
+        font-size: 15px;
+        padding-right: 40px;
+    }
+
+    .left-info .content {
+        bottom: 6%;
+    }
+}
+
+/* Tablets e celulares */
+@media (max-width: 1100px) {
+    .header {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 20px 5%;
+    }
+
+    .social-media {
+        margin: 0;
+    }
+
+    .social-media a {
+        margin: 0 0 0 8px;
+    }
+
+    .navbar {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        margin-top: 15px;
+    }
+
+    .navbar a {
+        margin-left: 0;
+    }
+
+    .penetrate-blur h1,
+    .right-info h1 {
+        font-size: 20vw;
+    }
+
+    .right-info h3 {
+        font-size: 8vw;
+        margin-left: 5px;
+        transform: translateY(13vw);
+    }
+
+    .left-info .penetrate-blur {
+        padding-right: 8px;
+        padding-bottom: 28vh;
+    }
+
+    .slide:nth-child(n) .penetrate-blur h1 {
+        margin-right: 0;
+    }
+
+    .slide:nth-child(n) .right-info h1 {
+        margin-left: 4px;
+    }
+
+    .slide .right-info {
+        padding-bottom: 28vh;
+        pointer-events: none;
+    }
+
+    /* O texto passa a ocupar a largura toda, em cima dos botões */
+    .left-info .content {
+        bottom: 100px;
+        left: 5vw;
+        width: 90vw;
+        padding: 20px;
+        background: rgba(0, 0, 0, .45);
+        border-radius: 6px;
+    }
+
+    .content p {
+        padding-right: 0;
+        text-align: left;
+    }
+
+    .navigation {
+        bottom: 25px;
+    }
+}
+
+@media (max-width: 500px) {
+    .logo {
+        font-size: 26px;
+    }
+
+    .navbar a {
+        font-size: clamp(13px, 4vw, 16px);
+    }
+
+    .left-info .content {
+        padding: 15px;
+    }
+
+    .content h3 {
+        font-size: 17px;
+    }
+
+    .content p {
+        font-size: 13px;
+        margin: 8px 0 12px;
+    }
+
+    .content .btn {
+        padding: 9px 20px;
+        font-size: 14px;
+    }
+
+    .left-info .penetrate-blur,
+    .slide .right-info {
+        padding-bottom: 42vh;
+    }
+}
